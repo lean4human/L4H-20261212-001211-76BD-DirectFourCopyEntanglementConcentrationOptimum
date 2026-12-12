@@ -24,6 +24,30 @@
           "value": "确定从任意未知双量子比特纯态的四份拷贝产生贝尔对的精确概率，并判定同一协议能否对所有输入同时最优。"
         }
       },
+      "review": {
+        "boundary_cases": "The state domain includes product inputs with zero conclusive success and equal-weight entangled inputs. Zero effects, zero-probability outcomes, and instruments that can fail are allowed.",
+        "correspondence": {
+          "conclusion": "The exact probability requires a simultaneous witness and a matching upper bound. The Lean proposition verifies attainment and dominance for candidate coefficients, and a positive answer should specify both values. Its negation rules out a common optimum in the formalized class. The individual pointwise values would still require a separate determination if the common optimum failed to exist.",
+          "correspondence": "The four-copy amplitude is expressed as a product. Positivity gives equivalent branchwise Bell constraints, and terminal identity completeness and leaf probability sums express the normalized two-branch instrument.",
+          "definitions": "The frozen manuscript adopts the paper’s Bell target and the equality of a success-map trace with its Bell matrix element. Terminal Kraus leaves and effect sums express these definitions in the Lean target.",
+          "hypotheses": "Every input is a normalized pure two-qubit state with unknown amplitudes and unknown Schmidt bases. The parties may process all four copies locally with classical communication, and the protocol is fixed across inputs.",
+          "reviewer": "site-review-Au6v1Ch4Z3Ir6CjMCPhZy9y3KGJEuHoMKOP7hcBVQvw",
+          "scope": "The target uses countable adaptive local instruments with probability-one termination and unbounded finite history length. It addresses the optimum for direct four-copy processing beyond the paper’s restricted concatenation result.",
+          "source_statement": "The introduction on page one asks for the optimal success probability for two and four copies. The direct four-copy direction is identified on page six and uses the two operational definitions on page two."
+        },
+        "dependencies": "The frozen target imports Mathlib. Its correspondence uses positive effects, Kraus refinement, the Schmidt representation, and positivity of successful output maps. The separate fixed refutation is historical context.",
+        "domains": "The input is a complex two-by-two coefficient matrix. Each local four-copy basis has sixteen elements, each successful party returns one qubit, and classical histories are finite lists of natural outcomes.",
+        "evidence": {
+          "audit_sha256": "222f8a89b700ce87ede25a8e881ef3eed1f77923226fd981dfb2a2ac7438e61e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "404f1283de8d24c4171b9fc6149114e64f528efd33f127c62682b54f7265a72c"
+        },
+        "nonvacuity": "Normalized inputs and terminating instruments exist. A root failure yields a valid instrument, and the separate singlet-sector result supplies a concrete nonzero success branch for comparison.",
+        "preparer": "site-publication-d2b51234a30472f0c046e707c61f465b592aea49",
+        "reviewer": "site-review-Au6v1Ch4Z3Ir6CjMCPhZy9y3KGJEuHoMKOP7hcBVQvw",
+        "source_sha256": "d2693500fc3b42e687b536f90b1b8eda473efaca8d9bd8c704aff52bb64d22a8",
+        "target_digest": "347186e7b1b41b912e79bc0fb2588aa7d88727b2c15aefce59a00245e4cdb5c1"
+      },
       "source": {
         "authors": [
           "Alexandre C. Orthey, Jr.",
@@ -37,7 +61,7 @@
         "revision": "d2b51234a30472f0c046e707c61f465b592aea49",
         "sha256": "d2693500fc3b42e687b536f90b1b8eda473efaca8d9bd8c704aff52bb64d22a8"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "347186e7b1b41b912e79bc0fb2588aa7d88727b2c15aefce59a00245e4cdb5c1"
     }
   }
