@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Both rank-one product inputs and maximally entangled inputs satisfy the input assumptions. Neither an entanglement threshold nor a choice of Schmidt basis is imposed.",
+      "clause": "normalized-four-copy-input",
+      "conclusion": "The protocol acts on four copies of the same bipartite input, with one output qubit per party on the successful branch.",
+      "definitions": "The four local bit positions label each local input space. The product of the four matching matrix entries gives the amplitude of the identical-copy tensor power.",
+      "dependencies": "The input uses finite matrices over the complex numbers and finite sums of squared norms supplied by Mathlib.",
+      "hypotheses": "Purity and normalization are imposed by the use of a vector of complex amplitudes and the explicit sum of its squared moduli.",
+      "nonvacuity": "The matrix with only the upper left entry equal to one is normalized. The two equal diagonal entries of the Bell state also give a normalized matrix.",
+      "quantifiers": "The amplitude matrix ranges over all complex two by two matrices of squared norm one, with no dependence of the chosen protocol on that matrix.",
+      "scope_and_credit": "Orthey, Philip, Kondra and Streltsov gave the four-copy input family on page two in the opening of Section Four.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero effect marks an outcome of zero probability on that side, and a finite instrument is encoded using zero effects for unused outcome labels.",
+      "clause": "adaptive-local-instrument",
+      "conclusion": "The local constraints describe adaptive LOCC. Positive local child effects can be implemented on the support of their parent action and extended on its unused subspace.",
+      "definitions": "The node kind chooses Alice, Bob, success, or failure. Each stored local effect is the Gram matrix of the accumulated local action on the original input.",
+      "dependencies": "The instrument uses positive semidefinite matrices and entrywise convergent outcome sums. Support factorization gives the interpretation of the local effect constraints.",
+      "hypotheses": "Both root effects are identities and every local effect is positive semidefinite. At a local step the other effect is unchanged and the acting effects sum to the parent effect.",
+      "nonvacuity": "A root failure with identity effects and all later effects zero is an admissible terminating instrument. A finite protocol has a countable-history representation.",
+      "quantifiers": "At every history, all outcomes of a local step are included in one countable sum. The acting party and its outcomes may depend on the whole history.",
+      "scope_and_credit": "The paper frames the task in terms of LOCC maps. The history representation specifies the operational class of the frozen direct-processing target.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Terminal histories may have arbitrarily large finite depth. Any nonterminating path carries zero total missing probability under the terminal identity condition.",
+      "clause": "two-branch-completeness",
+      "conclusion": "Summing the completely positive success and failure branches yields a trace-preserving instrument. The identity sum expresses probability-one termination.",
+      "definitions": "Each terminal effect is the tensor product of the two local effects. Success effects are fixed by the two leaf Kraus operators.",
+      "dependencies": "For a failure history a local realization can discard the output and prepare a fixed product output. Only its effect is used in the joint completeness condition.",
+      "hypotheses": "The terminal sum is imposed in addition to local completeness. Children of terminal nodes have zero effects, which prevents counting further probability along a terminated history.",
+      "nonvacuity": "A protocol that always declares failure at the root satisfies joint completeness and leaves the success map zero.",
+      "quantifiers": "The sum over terminal histories includes every success and failure history. The identity condition is imposed on every matrix entry of the joint input space.",
+      "scope_and_credit": "The two trace-nonincreasing branches and their trace-preserving sum are the setup immediately before Definition One on page two.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The zero vector is permitted at a successful leaf. A product input remains product at each leaf and can lie on the Bell ray only with zero amplitude.",
+      "clause": "fixed-bell-output-and-success-trace",
+      "conclusion": "A positive success output has trace equal to its Bell matrix element precisely when it is supported on the Bell ray. Positivity gives that support for each successful summand.",
+      "definitions": "Zero off-diagonal output entries and equal diagonal entries implement the Bell ray. Squared norms of the unnormalized leaves sum to the success probability.",
+      "dependencies": "The correspondence uses positivity of the unnormalized success outputs and orthogonal projection onto the normalized Bell vector.",
+      "hypotheses": "Each success leaf arises from local Kraus operators with effects specified by the instrument. The positive outputs are added as density operators over the success leaves.",
+      "nonvacuity": "The zero success map meets the conclusive condition. The recorded singlet-sector example separately exhibits a universal branch with positive probability at an entangled input.",
+      "quantifiers": "For every normalized input and every successful history the same leaf operators must give a vector on the fixed Bell ray.",
+      "scope_and_credit": "Page two, Definition One supplies the success condition. The overall trace includes all successes, as spelled out in the frozen statement.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The determinant product is zero on product inputs and one quarter at equal Schmidt weights. The quadratic basis term is the square of the determinant product.",
+      "clause": "determinant-polynomial-value",
+      "conclusion": "An attained optimum is locally unitarily invariant. Its symmetric homogeneous probability polynomial vanishes at product inputs and on the normalized simplex has the two stated basis terms.",
+      "definitions": "The modulus squared of the determinant is the product of the two squared Schmidt coefficients. The proposed value is linear plus quadratic in that product.",
+      "dependencies": "This value representation uses the determinant and reduced-state eigenvalues. Phase averaging keeps only matched powers in the four-copy probability.",
+      "hypotheses": "The protocol class and input family are invariant under local unitary preprocessing. Four identical copies give degree four in Schmidt weights after phase averaging.",
+      "nonvacuity": "Normalized Schmidt weights vary continuously between product and maximally entangled states. The two basis terms are linearly independent over this interval.",
+      "quantifiers": "One pair of real coefficients is shared by every normalized input. The degree restriction concerns the probability of a simultaneously optimal protocol.",
+      "scope_and_credit": "The two coefficients encode the source question in the frozen manuscript. The paper gives no coefficients for the exact unrestricted optimum.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equality applies at product and entangled inputs alike, including the case of zero total success.",
+      "clause": "attainment-by-one-protocol",
+      "conclusion": "Attainment is a pointwise equality for one protocol over the whole input family, giving the simultaneous witness required by the second definition.",
+      "definitions": "The chosen instrument satisfies the local completeness and universality predicates. Its total success probability is equal to the proposed value on every input.",
+      "dependencies": "The equality uses the total probability over success histories and the value given by the common real coefficients.",
+      "hypotheses": "The same conclusive LOCC instrument acts on every input from the family of arbitrary normalized pure two-qubit states.",
+      "nonvacuity": "Selecting a new instrument for each input would change the quantifier order. The single shared witness makes attainment a substantive requirement.",
+      "quantifiers": "The two coefficients and the instrument are existentially fixed before the universal quantifier over normalized inputs.",
+      "scope_and_credit": "The common optimum is the concept defined by the four authors in Definition Two on page two. The manuscript asks the answer to give its exact coefficients.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The bound covers the chosen witness, the always-fail instrument, finite-depth competitors, and countable instruments with probability-one termination.",
+      "clause": "upper-bound-for-every-competitor",
+      "conclusion": "The competing success probability is at most the proposed optimum. Along with equality for the witness, this establishes the pointwise maximal value.",
+      "definitions": "The competitor is measured by the same success probability function and compared with the exact same coefficient value that the witness attains.",
+      "dependencies": "The inequality depends on the operational instrument class and the same determinant polynomial used in the preceding attainment equality.",
+      "hypotheses": "The competing instruments can make joint local operations on all four copies and use adaptive classical communication.",
+      "nonvacuity": "The comparison quantifies over admissible protocols independently of the witness. The already recorded direct singlet-sector branch beats the paper’s separate candidate bound.",
+      "quantifiers": "For every competing instrument and every normalized input, conclusive universality and instrument validity imply the pointwise inequality.",
+      "scope_and_credit": "The introduction and Definition Two provide the optimization problem. Theorem Three applies to concatenated two-qubit protocols and its proposed extension was later refuted by Trureturing.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "404f1283de8d24c4171b9fc6149114e64f528efd33f127c62682b54f7265a72c",
+  "repository": "lean4human/L4H-20261212-001211-76BD-DirectFourCopyEntanglementConcentrationOptimum",
+  "reviewer_operation": "site-review-Au6v1Ch4Z3Ir6CjMCPhZy9y3KGJEuHoMKOP7hcBVQvw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page one supplies the original optimal-probability question, page two supplies Definitions One and Two and the arbitrary normalized four-copy input, and page six explicitly identifies direct four-copy processing. The frozen clauses cover the input, adaptive local instrument and trace completeness, the successful Bell output, the exact value representation, attainment by one fixed protocol, and the matching upper bound for every admissible competitor. Theorem Three is confined to concatenated two-qubit operations. The fixed Trureturing result refutes the proposed extension of that bound only.",
+  "source_digest": "d2693500fc3b42e687b536f90b1b8eda473efaca8d9bd8c704aff52bb64d22a8",
+  "target_id": "proposition"
+}
