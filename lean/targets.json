@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-001211-76BD-DirectFourCopyEntanglementConcentrationOptimum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Alice and Bob share four identical copies of an arbitrary normalized pure two-qubit state $\\lvert\\psi\\rangle=\\sum_{i,j=0}^{1}C_{ij}\\lvert i\\rangle_A\\lvert j\\rangle_B$. They must fix their protocol without knowing the amplitudes or Schmidt bases. They may process all four copies jointly within each laboratory by local operations and classical communication. On success the output must be the Bell state $\\lvert\\phi^+\\rangle=(\\lvert00\\rangle+\\lvert11\\rangle)/\\sqrt{2}$.\n\nWrite $\\rho=\\lvert\\psi\\rangle\\langle\\psi\\rvert$. A protocol $P$ has completely positive, trace-nonincreasing success and failure maps whose sum is trace preserving. Its success map $\\mathcal E_P$ is universal and conclusive if, for every normalized pure input, \n$$\n\\langle\\phi^+\\rvert\\mathcal E_P(\\rho^{\\otimes4})\\lvert\\phi^+\\rangle\n=\\operatorname{Tr}\\!\\bigl(\\mathcal E_P(\\rho^{\\otimes4})\\bigr)\n=:p_P(C).\n$$\nDetermine the exact pointwise optimal success probability over all such protocols and settle whether one fixed protocol attains it on every input, as required by Definition Two.\n\nFor a simultaneously attaining protocol, express the answer by finding the exact coefficients $a,b$ in $a d+b d^2$, where $d=\\lvert\\det C\\rvert^2$ is the product of the two squared Schmidt coefficients. Establish both the upper bound for every competing universal protocol and equality for one universal protocol on every normalized input.",
+          "title": "Optimal probability of direct four-copy universal entanglement concentration",
+          "value": "Determines the exact probability of producing a Bell pair from four copies of any unknown pure two-qubit state and tests simultaneous optimality over all inputs."
+        },
+        "zh": {
+          "statement": "Alice 和 Bob 共享任意归一化双量子比特纯态 $\\lvert\\psi\\rangle=\\sum_{i,j=0}^{1}C_{ij}\\lvert i\\rangle_A\\lvert j\\rangle_B$ 的四份相同拷贝。双方须在未知振幅和 Schmidt 基的情况下预先选定协议。他们可以在各自实验室内对四份拷贝进行联合操作，并进行经典通信。成功时输出必须是固定的 Bell 态 $\\lvert\\phi^+\\rangle=(\\lvert00\\rangle+\\lvert11\\rangle)/\\sqrt{2}$。\n\n记 $\\rho=\\lvert\\psi\\rangle\\langle\\psi\\rvert$。协议 $P$ 的成功映射与失败映射均完全正且迹不增，两者之和保迹。若对每个归一化纯态输入都有\n$$\n\\langle\\phi^+\\rvert\\mathcal E_P(\\rho^{\\otimes4})\\lvert\\phi^+\\rangle\n=\\operatorname{Tr}\\!\\bigl(\\mathcal E_P(\\rho^{\\otimes4})\\bigr)\n=:p_P(C),\n$$\n则成功映射 $\\mathcal E_P$ 对这族输入通用且确证。\n\n求所有此类协议的逐输入精确最优成功概率，并依定义二判定是否有同一个固定协议对每个输入达到该值。若存在这样的协议，设 $d=\\lvert\\det C\\rvert^2$ 为两个 Schmidt 系数的平方之积，求 $a d+b d^2$ 中 $a,b$ 的确切值。证明该值对每个竞争协议均为上界，并由同一个通用协议在所有归一化输入上达到。",
+          "title": "直接四拷贝通用纠缠浓缩的最优成功概率",
+          "value": "确定从任意未知双量子比特纯态的四份拷贝产生贝尔对的精确概率，并判定同一协议能否对所有输入同时最优。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Alexandre C. Orthey, Jr.",
+          "Aby Philip",
+          "Tulja Varun Kondra",
+          "Alexander Streltsov"
+        ],
+        "locator": "The optimal probability question in the Introduction on page one, Definitions One and Two on page two, and the future work paragraph on direct four-copy processing in the concluding remarks on page six.",
+        "path": "README.md",
+        "prior_credit": "Orthey, Philip, Kondra and Streltsov posed the optimal probability question and established a tight bound for concatenated two-qubit protocols. They credited Kálmán and coauthors for the protocol achieving that bound. The Trureturing dossier establishes a direct singlet-sector counterexample to the proposed extension.",
+        "revision": "d2b51234a30472f0c046e707c61f465b592aea49",
+        "sha256": "d2693500fc3b42e687b536f90b1b8eda473efaca8d9bd8c704aff52bb64d22a8"
+      },
+      "state": "preparing",
+      "target_digest": "347186e7b1b41b912e79bc0fb2588aa7d88727b2c15aefce59a00245e4cdb5c1"
+    }
+  }
 }
